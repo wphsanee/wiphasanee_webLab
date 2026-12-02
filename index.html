@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สมุดเยี่ยม | Guestbook</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>สมุดเยี่ยม</h1>
+      <p>ฝากข้อความถึงเราได้เลย</p>
+    </header>
+
+    <form id="message-form">
+      <label for="name">ชื่อของคุณ</label>
+      <input id="name" type="text" maxlength="50" required placeholder="เช่น สมชาย">
+
+      <label for="message">ข้อความ</label>
+      <textarea id="message" rows="3" maxlength="500" required
+                placeholder="พิมพ์ข้อความที่นี่..."></textarea>
+
+      <button type="submit" id="submit-btn">ส่งข้อความ</button>
+      <p id="status"></p>
+    </form>
+
+    <h2>ข้อความทั้งหมด</h2>
+    <ul id="message-list">
+      <li class="notice">กำลังโหลด...</li>
+    </ul>
+  </main>
+    <!-- 1) โหลดไลบรารี Supabase จาก CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <!-- 2) โหลดโค้ดของเราเอง (ต้องอยู่หลังบรรทัดบน) -->
+  <script src="app.js"></script>
+</body>
+</html>
